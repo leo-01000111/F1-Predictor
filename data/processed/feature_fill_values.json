@@ -24,14 +24,14 @@
   "humidity_pct_mean": 71.25,
   "is_wet_race": 0.0,
   "round_fraction": 0.5,
-  "driver_elo": 1511.1914340559192,
+  "driver_elo": 1511.1255402154106,
   "driver_wet_avg_finish": 10.875,
   "circuit_grid_conversion": 12.0,
-  "championship_pressure": 0.495,
+  "championship_pressure": 0.4975,
   "team_form_5": 8.6,
   "grid_penalty_places": 0.0,
   "sprint_position_rel": 0.5,
   "driver_experience_norm": 0.67,
   "fp_longrun_gap_pct": 0.0,
-  "team_longrun_gap_pct": -0.2513298275009457
+  "team_longrun_gap_pct": -0.2519815186484975
 }
