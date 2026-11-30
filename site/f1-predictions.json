@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-29T20:21:10Z",
+ "updated_at": "2026-11-30T03:31:06Z",
  "season": 2026,
  "model": {
-  "trained_at": "2026-11-29T20:21:05.329276+00:00",
+  "trained_at": "2026-11-30T03:31:06.185305+00:00",
   "train_years": [
    2014,
    2025
@@ -14,7 +14,7 @@
   "holdout_races": 46,
   "winner_accuracy": 0.6521739130434783,
   "podium_accuracy": 0.6956521739130435,
-  "spearman": 0.6734597061479959,
+  "spearman": 0.6734351560289278,
   "importance": [
    {
     "group": "qualifying",
