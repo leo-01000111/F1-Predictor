@@ -1,72 +1,72 @@
 {
   "year": 2026,
-  "after_round": 22,
+  "after_round": 23,
   "rounds_total": 23,
-  "races_left": 1,
-  "generated_at": "2026-11-29T20:21:10Z",
+  "races_left": 0,
+  "generated_at": "2026-12-06T20:06:22Z",
   "method": "kalman_strength + two_stage_prequali finish model, n_sims=20000",
   "drivers": [
     {
       "driver": "ANT",
       "team": "Mercedes",
-      "points": 427.0,
-      "expected_points": 439.0,
+      "points": 442.0,
+      "expected_points": 442.0,
       "p_champion": 1.0,
       "p_top3": 1.0
     },
     {
       "driver": "VER",
       "team": "Red Bull Racing",
-      "points": 316.0,
-      "expected_points": 326.5,
+      "points": 341.0,
+      "expected_points": 341.0,
       "p_champion": 0.0,
       "p_top3": 1.0
     },
     {
       "driver": "RUS",
       "team": "Mercedes",
-      "points": 282.0,
-      "expected_points": 294.1,
+      "points": 292.0,
+      "expected_points": 292.0,
       "p_champion": 0.0,
-      "p_top3": 0.6579
+      "p_top3": 1.0
     },
     {
       "driver": "NOR",
       "team": "McLaren",
-      "points": 274.0,
-      "expected_points": 284.3,
+      "points": 286.0,
+      "expected_points": 286.0,
       "p_champion": 0.0,
-      "p_top3": 0.193
+      "p_top3": 0.0
     },
     {
       "driver": "HAM",
       "team": "Ferrari",
-      "points": 275.0,
-      "expected_points": 283.1,
+      "points": 283.0,
+      "expected_points": 283.0,
       "p_champion": 0.0,
-      "p_top3": 0.149
+      "p_top3": 0.0
     },
     {
       "driver": "LEC",
       "team": "Ferrari",
-      "points": 256.0,
-      "expected_points": 264.4,
+      "points": 262.0,
+      "expected_points": 262.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
     {
       "driver": "PIA",
       "team": "McLaren",
-      "points": 182.0,
-      "expected_points": 190.1,
+      "points": 200.0,
+      "expected_points": 200.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
     {
       "driver": "HAD",
       "team": "Red Bull Racing",
-      "points": 126.0,
-      "expected_points": 133.1,
+      "points": 130.0,
+      "expected_points": 130.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -74,15 +74,15 @@
       "driver": "LAW",
       "team": "Racing Bulls",
       "points": 91.0,
-      "expected_points": 95.6,
+      "expected_points": 91.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
     {
       "driver": "GAS",
       "team": "Alpine",
-      "points": 52.0,
-      "expected_points": 54.8,
+      "points": 54.0,
+      "expected_points": 54.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -90,7 +90,7 @@
       "driver": "LIN",
       "team": "Racing Bulls",
       "points": 38.0,
-      "expected_points": 42.0,
+      "expected_points": 38.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -98,23 +98,15 @@
       "driver": "COL",
       "team": "Alpine",
       "points": 35.0,
-      "expected_points": 36.7,
+      "expected_points": 35.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
     {
       "driver": "BEA",
       "team": "Haas F1 Team",
-      "points": 23.0,
-      "expected_points": 24.9,
-      "p_champion": 0.0,
-      "p_top3": 0.0
-    },
-    {
-      "driver": "HUL",
-      "team": "Audi",
-      "points": 14.0,
-      "expected_points": 17.5,
+      "points": 24.0,
+      "expected_points": 24.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -122,7 +114,15 @@
       "driver": "BOR",
       "team": "Audi",
       "points": 15.0,
-      "expected_points": 17.5,
+      "expected_points": 15.0,
+      "p_champion": 0.0,
+      "p_top3": 0.0
+    },
+    {
+      "driver": "HUL",
+      "team": "Audi",
+      "points": 14.0,
+      "expected_points": 14.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -130,7 +130,7 @@
       "driver": "SAI",
       "team": "Williams",
       "points": 11.0,
-      "expected_points": 12.0,
+      "expected_points": 11.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -138,7 +138,15 @@
       "driver": "ALO",
       "team": "Aston Martin",
       "points": 7.0,
-      "expected_points": 7.5,
+      "expected_points": 7.0,
+      "p_champion": 0.0,
+      "p_top3": 0.0
+    },
+    {
+      "driver": "OCO",
+      "team": NaN,
+      "points": 7.0,
+      "expected_points": 7.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -146,31 +154,23 @@
       "driver": "ALB",
       "team": "Williams",
       "points": 5.0,
-      "expected_points": 5.7,
+      "expected_points": 5.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
     {
-      "driver": "CAM",
-      "team": "Haas F1 Team",
-      "points": 0.0,
-      "expected_points": 0.7,
+      "driver": "HIR",
+      "team": NaN,
+      "points": 1.0,
+      "expected_points": 1.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
     {
-      "driver": "STR",
-      "team": "Aston Martin",
-      "points": 0.0,
-      "expected_points": 0.2,
-      "p_champion": 0.0,
-      "p_top3": 0.0
-    },
-    {
-      "driver": "PER",
-      "team": "Cadillac",
-      "points": 0.0,
-      "expected_points": 0.2,
+      "driver": "TSU",
+      "team": NaN,
+      "points": 1.0,
+      "expected_points": 1.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     },
@@ -178,7 +178,31 @@
       "driver": "BOT",
       "team": "Cadillac",
       "points": 0.0,
-      "expected_points": 0.1,
+      "expected_points": 0.0,
+      "p_champion": 0.0,
+      "p_top3": 0.0
+    },
+    {
+      "driver": "CAM",
+      "team": "Haas F1 Team",
+      "points": 0.0,
+      "expected_points": 0.0,
+      "p_champion": 0.0,
+      "p_top3": 0.0
+    },
+    {
+      "driver": "PER",
+      "team": "Cadillac",
+      "points": 0.0,
+      "expected_points": 0.0,
+      "p_champion": 0.0,
+      "p_top3": 0.0
+    },
+    {
+      "driver": "STR",
+      "team": "Aston Martin",
+      "points": 0.0,
+      "expected_points": 0.0,
       "p_champion": 0.0,
       "p_top3": 0.0
     }
@@ -186,68 +210,68 @@
   "teams": [
     {
       "team": "Mercedes",
-      "points": 709.0,
-      "expected_points": 733.0,
+      "points": 734.0,
+      "expected_points": 734.0,
       "p_champion": 1.0
     },
     {
       "team": "Ferrari",
-      "points": 531.0,
-      "expected_points": 547.6,
+      "points": 545.0,
+      "expected_points": 545.0,
       "p_champion": 0.0
     },
     {
       "team": "McLaren",
-      "points": 456.0,
-      "expected_points": 474.3,
+      "points": 486.0,
+      "expected_points": 486.0,
       "p_champion": 0.0
     },
     {
       "team": "Red Bull Racing",
-      "points": 456.0,
-      "expected_points": 473.6,
+      "points": 485.0,
+      "expected_points": 485.0,
       "p_champion": 0.0
     },
     {
       "team": "Racing Bulls",
       "points": 116.0,
-      "expected_points": 124.6,
+      "expected_points": 116.0,
       "p_champion": 0.0
     },
     {
       "team": "Alpine",
-      "points": 87.0,
-      "expected_points": 91.5,
+      "points": 89.0,
+      "expected_points": 89.0,
+      "p_champion": 0.0
+    },
+    {
+      "team": "Haas F1 Team",
+      "points": 32.0,
+      "expected_points": 32.0,
       "p_champion": 0.0
     },
     {
       "team": "Audi",
       "points": 29.0,
-      "expected_points": 35.0,
-      "p_champion": 0.0
-    },
-    {
-      "team": "Haas F1 Team",
-      "points": 31.0,
-      "expected_points": 33.7,
+      "expected_points": 29.0,
       "p_champion": 0.0
     },
     {
       "team": "Williams",
       "points": 16.0,
-      "expected_points": 17.8,
+      "expected_points": 16.0,
       "p_champion": 0.0
     },
     {
       "team": "Aston Martin",
       "points": 7.0,
-      "expected_points": 7.7,
+      "expected_points": 7.0,
       "p_champion": 0.0
     },
     {
       "team": "Cadillac",
       "points": 0.0,
-      "expected_points": 0.2,
+      "expected_points": 0.0,
       "p_champion": 0.0
     }
   ]

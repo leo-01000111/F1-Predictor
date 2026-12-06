@@ -1,12 +1,12 @@
 {
   "grid_position": 11.0,
-  "quali_gap_relative": 0.4445890236228037,
+  "quali_gap_relative": 0.44454334639278686,
   "grid_position_rel": 0.5,
   "teammate_quali_delta": 0.0,
   "car_pace_delta_pct": 3.0,
   "driver_form_5": 11.2,
   "driver_form_10": 11.3,
-  "driver_form_ewm": 11.162389586054925,
+  "driver_form_ewm": 11.17166873191206,
   "circuit_avg_finish": 10.0,
   "circuit_podiums": 0.0,
   "circuit_appearances": 2.0,
@@ -24,14 +24,14 @@
   "humidity_pct_mean": 71.25,
   "is_wet_race": 0.0,
   "round_fraction": 0.5,
-  "driver_elo": 1511.1255402154106,
+  "driver_elo": 1511.1217498573474,
   "driver_wet_avg_finish": 10.875,
   "circuit_grid_conversion": 12.0,
-  "championship_pressure": 0.4975,
-  "team_form_5": 8.6,
+  "championship_pressure": 0.5,
+  "team_form_5": 8.8,
   "grid_penalty_places": 0.0,
   "sprint_position_rel": 0.5,
   "driver_experience_norm": 0.67,
   "fp_longrun_gap_pct": 0.0,
-  "team_longrun_gap_pct": -0.2519815186484975
+  "team_longrun_gap_pct": -0.2547741542445636
 }
