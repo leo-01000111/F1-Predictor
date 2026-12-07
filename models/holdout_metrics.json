@@ -1,11 +1,11 @@
 {
   "winner_accuracy": 0.6382978723404256,
   "podium_accuracy": 0.6950354609929078,
-  "brier_p1": 0.025076741461928932,
+  "brier_p1": 0.025078805461928935,
   "mean_spearman_r": 0.6762341898813977,
-  "mean_mae_position": 3.4003868848620598,
+  "mean_mae_position": 3.4004385289626398,
   "n_holdout_races": 47,
-  "mean_log_loss_winner": 1.0411751715118096,
+  "mean_log_loss_winner": 1.0413634215330505,
   "baselines": {
     "winner_accuracy_pole": 0.6595744680851063,
     "podium_accuracy_grid_top3": 0.673758865248227,
@@ -34,8 +34,8 @@
   "temperature": 0.784,
   "promotion": {
     "decision": "promote",
-    "reason": "candidate vs current +0.002, vs grid -1.090: not clearly worse",
-    "checked_at": "2026-12-06T20:06:21.880973+00:00",
+    "reason": "candidate vs current +0.000, vs grid -1.089: not clearly worse",
+    "checked_at": "2026-12-07T03:36:01.488843+00:00",
     "thresholds": {
       "max_worse_vs_current": 0.05,
       "max_worse_vs_grid": 0.0,
@@ -46,8 +46,8 @@
     ],
     "n_races": 23,
     "ll_top3": {
-      "candidate": 4.5803,
-      "current": 4.5787,
+      "candidate": 4.5815,
+      "current": 4.5815,
       "grid": 5.6702
     },
     "median_temperature": {
@@ -56,14 +56,14 @@
       "grid": 2.399
     },
     "candidate_minus_current": [
-      0.0016,
-      -0.0117,
-      0.0142
+      0.0,
+      0.0,
+      0.0
     ],
     "candidate_minus_grid": [
-      -1.0899,
-      -2.1748,
-      -0.2396
+      -1.0886,
+      -2.1724,
+      -0.2384
     ]
   }
 }

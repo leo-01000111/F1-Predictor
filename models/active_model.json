@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:06:21.883551+00:00",
+  "generated_at": "2026-12-07T03:36:01.491884+00:00",
   "model_family": "two_stage_v5",
   "model_artifact": "xgb_race.pkl",
   "train_years": [
@@ -78,8 +78,8 @@
   "n_seeds": 5,
   "promotion": {
     "decision": "promote",
-    "reason": "candidate vs current +0.002, vs grid -1.090: not clearly worse",
-    "checked_at": "2026-12-06T20:06:21.880973+00:00",
+    "reason": "candidate vs current +0.000, vs grid -1.089: not clearly worse",
+    "checked_at": "2026-12-07T03:36:01.488843+00:00",
     "thresholds": {
       "max_worse_vs_current": 0.05,
       "max_worse_vs_grid": 0.0,
@@ -90,8 +90,8 @@
     ],
     "n_races": 23,
     "ll_top3": {
-      "candidate": 4.5803,
-      "current": 4.5787,
+      "candidate": 4.5815,
+      "current": 4.5815,
       "grid": 5.6702
     },
     "median_temperature": {
@@ -100,14 +100,14 @@
       "grid": 2.399
     },
     "candidate_minus_current": [
-      0.0016,
-      -0.0117,
-      0.0142
+      0.0,
+      0.0,
+      0.0
     ],
     "candidate_minus_grid": [
-      -1.0899,
-      -2.1748,
-      -0.2396
+      -1.0886,
+      -2.1724,
+      -0.2384
     ]
   }
 }
