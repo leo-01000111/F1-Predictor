@@ -1535,3 +1535,9 @@
 {"ts": "2026-12-26T06:04:00Z", "kind": "step", "run_id": "51906603866", "runner": "github", "step": "export", "cmd": "scripts/export_site_json.py --year 2026", "started": "2026-12-26T06:03:59Z", "exit_code": 0, "seconds": 1.7, "tail": ["2026-12-26 06:04:00.394 | INFO     | src.models.xgb_model:load:161 - Loaded XGBRacePredictor <- /home/runner/work/F1-Predictor/F1-Predictor/models/xgb_race.pkl", "site/f1-predictions.json unchanged"]}
 {"ts": "2026-12-26T06:04:00Z", "kind": "data", "run_id": "51906603866", "runner": "github", "what": "site_json", "changed": false}
 {"ts": "2026-12-26T06:04:00Z", "kind": "tick_end", "run_id": "51906603866", "runner": "github", "ok": true, "seconds": 2.5}
+{"ts": "2026-12-26T13:18:02Z", "kind": "tick_start", "run_id": "51953168274", "runner": "github", "event": "schedule", "cron": "23 * * * 6,0,1", "sha": "4dad6f8", "simulated_now": null, "cron_delay_min": 55.0, "dry_run": false}
+{"ts": "2026-12-26T13:18:03Z", "kind": "decision", "run_id": "51953168274", "runner": "github", "step": "ingest", "msg": "nothing to do (23 2026 rounds in race_results)"}
+{"ts": "2026-12-26T13:18:03Z", "kind": "decision", "run_id": "51953168274", "runner": "github", "step": "predict", "msg": "no upcoming race this season"}
+{"ts": "2026-12-26T13:18:05Z", "kind": "step", "run_id": "51953168274", "runner": "github", "step": "export", "cmd": "scripts/export_site_json.py --year 2026", "started": "2026-12-26T13:18:03Z", "exit_code": 0, "seconds": 1.8, "tail": ["2026-12-26 13:18:04.750 | INFO     | src.models.xgb_model:load:161 - Loaded XGBRacePredictor <- /home/runner/work/F1-Predictor/F1-Predictor/models/xgb_race.pkl", "site/f1-predictions.json unchanged"]}
+{"ts": "2026-12-26T13:18:05Z", "kind": "data", "run_id": "51953168274", "runner": "github", "what": "site_json", "changed": false}
+{"ts": "2026-12-26T13:18:05Z", "kind": "tick_end", "run_id": "51953168274", "runner": "github", "ok": true, "seconds": 3.0}
